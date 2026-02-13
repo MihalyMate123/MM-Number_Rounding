@@ -13,6 +13,6 @@ def step_given_decimel(context,tizedes):
 def step_when_rounding_number(context):
     context.result = round_number(context.szam,context.tizedes)
 
-@then('the result should be "{answer}"')
+@then('the result should be "{answer:g}"')
 def step_then_result(context,answer):
     assert context.result == answer, f"Expected result: {answer}, de a kapott érték: {context.result}"
